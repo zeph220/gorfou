@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="fr">
+	<head>
+		<meta charset="utf-8">
+		<title>Gorfou - Accueil</title>
+		<link rel="stylesheet" href="css/accueil.css">
+		<link rel="preconnect" href="https://fonts.googleapis.com">
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+		<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Nunito+Sans:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+		<noscript>
+			<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Nunito+Sans:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+		</noscript>
+		<link rel="icon" href="assets/favicon.ico" type="image/x-icon">
+		<meta name="description" content="Bienvenue sur le site officiel de l'équipage du Gorfou">
+	</head>
+	<body>
+		<header class="header">
+			<a href="index.html" class="logo" aria-label="Retour à l'accueil">
+				<img src="assets/favicon.ico" alt="Accueil">
+			</a>
+			<nav class="nav">
+				<a href="index.html">Accueil</a>
+				<a href="histoire.html">Histoire</a>
+				<a href="décorations.html">Accomplissements</a>
+				<a href="camps.html">Camps</a>
+				<a href="https://21emarine.vercel.app">Site du groupe</a>
+			</nav>
+			<div class="header-right"></div>
+		</header>
+
+		<section class="hero">
+			<h1 class="hero-titre">Gorfou</h1>
+			<p class="hero-devise">- Devise à personnaliser -</p>
+		</section>
+
+		<section class="bienvenue">
+			<h2>Bienvenue sur le site officiel de <span class="souligne">l'équipage du Gorfou</span></h2>
+		</section>
+
+		<section class="blason">
+			<div class="fanion-box">
+				<img src="assets/fanion.png" alt="Fanion du Gorfou sur son staff" width="452" height="301">
+			</div>
+			<p class="fanion-legende">Légende du fanion à personnaliser.</p>
+		</section>
+
+		<section class="presentation">
+			<h3>Titre de section à <span class="souligne">personnaliser</span></h3>
+			<p>Texte à remplacer.</p>
+			<p>Texte à remplacer.</p>
+		</section>
+
+		<section class="presentation-3d">
+			<div class="box-3d">
+				<model-viewer src="assets/gorfou.glb" alt="Modèle 3D à remplacer" auto-rotate camera-controls touch-action="pan-y" shadow-intensity="1" exposure="1.1"></model-viewer>
+				<p class="box-3d-echec" hidden>Ton navigateur n'arrive pas à afficher le modèle 3D. Vérifie que JavaScript et WebGL sont activés, puis recharge la page.</p>
+				<p class="box-3d-legende">Modèle 3D à personnaliser — fais-le tourner !</p>
+			</div>
+		</section>
+
+		<section class="bandeaux">
+			<a class="bandeau bandeau-histoire" href="histoire.html">
+				<p>Découvrez <span class="souligne">l'histoire</span> de l'équipage du Gorfou</p>
+				<svg class="fleche" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+			</a>
+			<a class="bandeau bandeau-accomplissements" href="décorations.html">
+				<p>Découvrez <span class="souligne">les réussites</span> de l'équipage du Gorfou, aventures Cimes et engagement Raiders-scouts</p>
+				<svg class="fleche" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+			</a>
+			<a class="bandeau bandeau-camps" href="camps.html">
+				<p><span class="souligne">Les différents camps</span> de l'équipage en France</p>
+				<svg class="fleche" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+			</a>
+			<a class="bandeau bandeau-troupe" href="https://21emarine.vercel.app" target="_blank" rel="noopener">
+				<p>La <span class="souligne">troupe XXIe Marine</span> Versailles</p>
+				<svg class="fleche" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+			</a>
+			<a class="bandeau bandeau-scouts-europe" href="https://www.scouts-europe.org/" target="_blank" rel="noopener">
+				<p>Le <span class="souligne">mouvement des scouts d'Europe</span></p>
+				<svg class="fleche" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+			</a>
+		</section>
+
+		<footer class="pied">
+			<a href="contact.html">Contact</a>
+		</footer>
+		<script src="js/protection.js"></script>
+		<script src="js/rotation.js"></script>
+		<script src="js/stats.js"></script>
+		<script type="module" src="js/model-viewer.min.js"></script>
+		<script>
+			window.addEventListener("load", function () {
+				setTimeout(function () {
+					if (!customElements.get("model-viewer")) {
+						var echec = document.querySelector(".box-3d-echec");
+						if (echec) echec.hidden = false;
+					}
+				}, 4000);
+			});
+		</script>
+	</body>
+</html>
