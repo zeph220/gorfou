@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="fr">
+	<head>
+		<meta charset="utf-8">
+		<title>Gorfou - Accomplissements</title>
+		<link rel="stylesheet" href="css/accueil.css">
+		<link rel="preconnect" href="https://fonts.googleapis.com">
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+		<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Nunito+Sans:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+		<noscript>
+			<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Nunito+Sans:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+		</noscript>
+		<link rel="icon" href="assets/favicon.ico" type="image/x-icon">
+		<meta name="description" content="Les qualifications Cimes et les engagements Raiders de l'équipage du Gorfou">
+	</head>
+	<body>
+		<header class="header">
+			<a href="index.html" class="logo" aria-label="Retour à l'accueil">
+				<img src="assets/favicon.ico" alt="Accueil">
+			</a>
+			<nav class="nav">
+				<a href="index.html">Accueil</a>
+				<a href="histoire.html">Histoire</a>
+				<a href="décorations.html" class="actif">Accomplissements</a>
+				<a href="camps.html">Camps</a>
+				<a href="https://21emarine.vercel.app">Site du groupe</a>
+			</nav>
+			<div class="header-right"></div>
+		</header>
+
+		<section class="page-hero">
+			<h1 class="hero-titre">Les accomplissements du Gorfou</h1>
+						<p class="hero-devise">- Devise à personnaliser -</p>
+		</section>
+
+		<section class="histoire">
+			<div class="fiche">
+				<h2>L'aventure <span class="souligne">Cimes</span></h2>
+				<p>L'aventure Cimes est une proposition des scouts d'Europe pour les patrouilles et équipages qui choisissent de se fixer de grands objectifs : défis techniques ou sportifs, vie de prière, action missionnaire et progression individuelle de chacun. Quand la Cour d'honneur constate que tout a été mené à bien, l'équipage est qualifié Cimes et l'insigne vient se fixer sur le fanion du staff. On ne reste jamais sur un sommet : on va de sommet en sommet !</p>
+			</div>
+
+			<div class="fiche">
+				<h2>Les qualifications <span class="souligne">Cimes</span> de l'équipage</h2>
+				<ul class="timeline-interactive">
+					<li>
+						<button class="tl-btn" type="button" aria-expanded="false"><span class="tl-pastille"></span><span class="tl-annee">Année</span><span class="tl-titre">Titre à personnaliser</span></button>
+						<div class="tl-detail" hidden><p>Texte à remplacer.</p></div>
+					</li>
+				</ul>
+			</div>
+
+			<div class="fiche">
+				<h2>L'engagement <span class="souligne">Raider-scout</span></h2>
+				<p>L'engagement Raider-scout est le sommet de la progression du scout aux scouts d'Europe : inspirée des raiders de Michel Menu, cette aventure s'adresse à ceux qui veulent donner le maximum, avec des exigences techniques, physiques et spirituelles élevées, couronnées par un grand raid.</p>
+			</div>
+
+			<div class="fiche">
+				<h2>Les <span class="souligne">Raiders</span> de l'équipage</h2>
+				<ul class="timeline-interactive">
+					<li>
+						<button class="tl-btn" type="button" aria-expanded="false"><span class="tl-pastille tl-pastille-raider"></span><span class="tl-annee">Année</span><span class="tl-titre">Nom à personnaliser</span></button>
+						<div class="tl-detail" hidden><p>Texte à remplacer.</p></div>
+					</li>
+				</ul>
+			</div>
+		</section>
+		<script>
+			document.querySelectorAll(".tl-btn").forEach(function (btn) {
+				btn.addEventListener("click", function () {
+					var detail = btn.nextElementSibling;
+					var ouvert = !detail.hidden;
+					document.querySelectorAll(".tl-detail").forEach(function (d) { d.hidden = true; });
+					document.querySelectorAll(".tl-btn").forEach(function (b) { b.setAttribute("aria-expanded", "false"); b.classList.remove("ouvert"); });
+					if (!ouvert) {
+						detail.hidden = false;
+						btn.setAttribute("aria-expanded", "true");
+						btn.classList.add("ouvert");
+					}
+				});
+			});
+		</script>
+
+		<footer class="pied">
+			<a href="contact.html">Contact</a>
+		</footer>
+		<script src="js/protection.js"></script>
+		<script src="js/rotation.js"></script>
+		<script src="js/stats.js"></script>
+	</body>
+</html>

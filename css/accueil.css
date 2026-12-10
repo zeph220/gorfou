@@ -1,0 +1,902 @@
+html.protege body {
+	user-select: none;
+	-webkit-user-select: none;
+	-moz-user-select: none;
+	-webkit-touch-callout: none;
+}
+
+html.protege img {
+	-webkit-user-drag: none;
+	pointer-events: none;
+}
+
+:root {
+	--brun: #5c3a01;
+	--ocre: #a16402;
+	--jaune: #faee07;
+	--ecume: #fdf9ee;
+	--or: #e8b04b;
+	--blanc: #ffffff;
+	--texte: #1f2933;
+}
+
+* {
+	margin: 0;
+	box-sizing: border-box;
+}
+
+body {
+	background-color: var(--ecume);
+	color: var(--texte);
+	font-family: "Nunito Sans", sans-serif;
+	line-height: 1.7;
+}
+
+h1, h2, h3 {
+	font-family: "Baloo 2", sans-serif;
+	line-height: 1.2;
+}
+
+.souligne {
+	text-decoration: underline;
+	text-decoration-color: var(--or);
+	text-decoration-thickness: 3px;
+	text-underline-offset: 6px;
+}
+
+.header {
+	position: fixed;
+	top: 0;
+	left: 0;
+	right: 0;
+	z-index: 10;
+	display: grid;
+	grid-template-columns: 1fr auto 1fr;
+	align-items: center;
+	padding: 0.75rem 1.5rem;
+	background-color: rgba(92, 58, 1, 0.88);
+	backdrop-filter: blur(8px);
+}
+
+.logo {
+	justify-self: start;
+	display: flex;
+	align-items: center;
+}
+
+.logo img {
+	height: 48px;
+	width: auto;
+	display: block;
+}
+
+.nav {
+	justify-self: center;
+	display: flex;
+	gap: 2rem;
+}
+
+.nav a {
+	text-decoration: none;
+	color: #ffffff;
+	font-weight: 700;
+	padding: 0.25rem 0;
+	border-bottom: 2px solid transparent;
+	transition: border-color 0.2s ease, color 0.2s ease;
+}
+
+.nav a:hover {
+	color: var(--jaune);
+	border-bottom-color: var(--jaune);
+}
+
+.header-right {
+	justify-self: end;
+	width: 48px;
+}
+
+.hero {
+	min-height: 100vh;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: center;
+	text-align: center;
+	gap: 1.25rem;
+	padding: 6rem 1.5rem 3rem;
+	background-color: var(--brun);
+	background-image: linear-gradient(160deg, rgba(92, 58, 1, 0.92) 0%, rgba(161, 100, 2, 0.85) 100%), url("../assets/fanion.png");
+	background-size: cover;
+	background-position: center;
+	background-repeat: no-repeat;
+	background-attachment: fixed;
+}
+
+.hero-titre {
+	font-size: clamp(3rem, 8vw, 5.5rem);
+	font-weight: 800;
+	color: #ffffff;
+	text-decoration: underline;
+	text-decoration-color: var(--or);
+	text-decoration-thickness: 4px;
+	text-underline-offset: 12px;
+}
+
+.hero-devise {
+	font-size: 1.35rem;
+	font-weight: 600;
+	letter-spacing: 0.12em;
+	color: var(--jaune);
+}
+
+.bienvenue {
+	max-width: 60rem;
+	margin: 0 auto;
+	padding: 4rem 1.5rem 1rem;
+	text-align: center;
+}
+
+.bienvenue h2 {
+	font-size: clamp(1.6rem, 3.5vw, 2.4rem);
+	color: var(--brun);
+}
+
+.blason {
+	max-width: 48rem;
+	margin: 0 auto;
+	padding: 2rem 1.5rem;
+	display: grid;
+	grid-template-columns: 1fr;
+	align-items: center;
+	gap: 2rem;
+}
+
+.blason p {
+	font-size: 1.05rem;
+}
+
+.fanion-box img {
+	width: 100%;
+	height: auto;
+	background-color: var(--ecume);
+	border-radius: 12px;
+	box-shadow: 0 12px 30px rgba(92, 58, 1, 0.25);
+}
+
+.fanion-legende {
+	text-align: center;
+	font-style: italic;
+	font-size: 0.95rem;
+	color: rgba(31, 41, 51, 0.7);
+}
+
+.presentation {
+	max-width: 48rem;
+	margin: 0 auto;
+	padding: 1rem 1.5rem 3rem;
+}
+
+.presentation h3 {
+	font-size: clamp(1.4rem, 3vw, 2rem);
+	color: var(--brun);
+	margin-bottom: 1.25rem;
+}
+
+.presentation-3d {
+	max-width: 48rem;
+	margin: 0 auto;
+	padding: 0 1.5rem 3rem;
+}
+
+.box-3d {
+	background-image: linear-gradient(160deg, var(--brun) 0%, var(--ocre) 100%);
+	border-radius: 18px;
+	box-shadow: 0 16px 40px rgba(92, 58, 1, 0.35), inset 0 0 60px rgba(161, 100, 2, 0.25);
+	padding: 1rem 1rem 0.5rem;
+}
+
+.box-3d model-viewer {
+	width: 100%;
+	height: 420px;
+	--poster-color: transparent;
+	--progress-bar-color: var(--jaune);
+	--progress-bar-height: 4px;
+}
+
+.box-3d-echec {
+	text-align: center;
+	font-weight: 600;
+	font-size: 0.95rem;
+	color: #ffffff;
+	background-color: rgba(255, 255, 255, 0.18);
+	border-radius: 10px;
+	padding: 0.75rem 1rem;
+	margin: 0.5rem 0.5rem 0;
+}
+
+.box-3d-legende {
+	text-align: center;
+	font-weight: 600;
+	font-size: 0.95rem;
+	color: rgba(255, 255, 255, 0.85);
+	padding: 0.5rem 0 0.75rem;
+}
+
+.presentation p {
+	margin-bottom: 1rem;
+}
+
+.bandeaux {
+	display: grid;
+}
+
+.bandeau {
+	position: relative;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	gap: 2rem;
+	min-height: 45vh;
+	width: 100%;
+	padding: 3rem 2rem;
+	text-decoration: none;
+	background-color: var(--brun);
+	background-size: cover;
+	background-position: center;
+	background-repeat: no-repeat;
+}
+
+.bandeau-histoire {
+	background-image: linear-gradient(rgba(92, 58, 1, 0.55), rgba(92, 58, 1, 0.55)), url("../assets/fanion.png");
+}
+
+.bandeau-accomplissements {
+	background-image: url("../assets/raider-cimes-insigne.png"), linear-gradient(160deg, #5c3a01, #f7e9a0);
+	background-size: contain, cover;
+	background-position: center;
+	background-repeat: no-repeat;
+}
+
+.bandeau-camps {
+	background-image: linear-gradient(rgba(92, 58, 1, 0.45), rgba(161, 100, 2, 0.35)), url("../assets/france-camps.png"), url("../assets/france-camps-flou.jpg");
+	background-size: cover, contain, cover;
+	background-position: center;
+	background-repeat: no-repeat;
+	background-color: #5c3a01;
+}
+
+.bandeau-troupe {
+	background-image: url("../assets/drapeau-troupe.png"), radial-gradient(ellipse at center, #f7e9a0 0%, #d8a53c 45%, #5c3a01 100%);
+	background-size: contain, cover;
+	background-position: center;
+	background-repeat: no-repeat;
+}
+
+.bandeau-scouts-europe {
+	background-image: linear-gradient(rgba(92, 58, 1, 0.6), rgba(92, 58, 1, 0.85)), url("../assets/croix-scouts-europe.png");
+	background-size: contain;
+}
+
+.bandeau p {
+	max-width: 42rem;
+	color: #ffffff;
+	font-weight: 700;
+	font-size: clamp(1.3rem, 3vw, 2.1rem);
+	line-height: 1.3;
+	opacity: 0.35;
+	transition: opacity 0.3s ease;
+}
+
+.bandeau .fleche {
+	width: clamp(3rem, 6vw, 4.5rem);
+	height: auto;
+	color: var(--jaune);
+	opacity: 0.35;
+	transition: opacity 0.3s ease, transform 0.3s ease;
+	flex-shrink: 0;
+}
+
+.bandeau:hover p,
+.bandeau:hover .fleche {
+	opacity: 1;
+}
+
+.bandeau:hover .fleche {
+	transform: translateX(0.75rem);
+}
+
+.bandeau .souligne {
+	text-decoration-color: var(--or);
+}
+
+.nav a.actif {
+	color: var(--or);
+	border-bottom-color: var(--or);
+}
+
+.page-hero {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: center;
+	text-align: center;
+	gap: 1rem;
+	min-height: 55vh;
+	padding: 6rem 1.5rem 3rem;
+	background-color: var(--brun);
+	background-image: linear-gradient(160deg, rgba(92, 58, 1, 0.92) 0%, rgba(161, 100, 2, 0.85) 100%), url("../assets/fanion.png");
+	background-size: cover;
+	background-position: center;
+	background-repeat: no-repeat;
+	background-attachment: fixed;
+}
+
+.page-hero .hero-titre {
+	font-size: clamp(2.2rem, 6vw, 4rem);
+}
+
+.histoire {
+	max-width: 48rem;
+	margin: 0 auto;
+	padding: 2rem 1.5rem 3rem;
+	display: flex;
+	flex-direction: column;
+	gap: 2.5rem;
+}
+
+.fiche, .etape {
+	background-color: #ffffff;
+	border-radius: 14px;
+	box-shadow: 0 10px 26px rgba(92, 58, 1, 0.14);
+	padding: 2rem 1.75rem;
+}
+
+.fiche h2, .etape h2 {
+	font-size: clamp(1.3rem, 2.6vw, 1.8rem);
+	color: var(--brun);
+	margin-bottom: 1.25rem;
+}
+
+.etape p {
+	font-size: 1.05rem;
+}
+
+.annee {
+	display: inline-block;
+	font-family: "Baloo 2", sans-serif;
+	font-weight: 800;
+	font-size: 0.85em;
+	color: #ffffff;
+	background-color: var(--ocre);
+	border-radius: 999px;
+	padding: 0.15em 0.7em;
+	margin-right: 0.5rem;
+	vertical-align: middle;
+}
+
+.fiche-liste {
+	display: grid;
+	gap: 0.75rem;
+}
+
+.fiche-liste div {
+	display: grid;
+	grid-template-columns: 10rem 1fr;
+	gap: 1rem;
+	padding-bottom: 0.75rem;
+	border-bottom: 1px solid rgba(92, 58, 1, 0.12);
+}
+
+.fiche-liste div:last-child {
+	border-bottom: none;
+	padding-bottom: 0;
+}
+
+.fiche-liste dt {
+	font-weight: 700;
+	color: var(--ocre);
+}
+
+.timeline {
+	list-style: none;
+	padding: 0;
+	display: grid;
+	gap: 0.6rem;
+}
+
+.timeline li {
+	display: flex;
+	align-items: baseline;
+	gap: 1rem;
+	padding-left: 1.25rem;
+	border-left: 3px solid var(--ocre);
+}
+
+.timeline-annee {
+	flex-shrink: 0;
+	min-width: 7.5rem;
+	font-family: "Baloo 2", sans-serif;
+	font-weight: 700;
+	color: var(--ocre);
+}
+
+.note {
+	margin-top: 1.25rem;
+	font-size: 0.9rem;
+	font-style: italic;
+	color: rgba(31, 41, 51, 0.7);
+}
+
+.timeline-interactive {
+	list-style: none;
+	padding: 0;
+	display: grid;
+	gap: 0.5rem;
+}
+
+.tl-btn {
+	display: flex;
+	align-items: center;
+	gap: 1rem;
+	width: 100%;
+	text-align: left;
+	font-family: inherit;
+	font-size: 1rem;
+	color: var(--texte);
+	background-color: rgba(161, 100, 2, 0.08);
+	border: none;
+	border-radius: 10px;
+	padding: 0.75rem 1rem;
+	cursor: pointer;
+	transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.tl-btn:hover {
+	background-color: rgba(161, 100, 2, 0.16);
+	transform: translateX(4px);
+}
+
+.tl-btn.ouvert {
+	background-color: rgba(161, 100, 2, 0.22);
+}
+
+.tl-pastille {
+	flex-shrink: 0;
+	width: 14px;
+	height: 14px;
+	border-radius: 50%;
+	background-color: var(--ocre);
+	box-shadow: 0 0 0 3px rgba(161, 100, 2, 0.2);
+	transition: transform 0.2s ease;
+}
+
+.tl-pastille-raider {
+	background-color: var(--jaune);
+	box-shadow: 0 0 0 3px rgba(250, 238, 7, 0.25);
+}
+
+.tl-btn.ouvert .tl-pastille {
+	transform: scale(1.3);
+}
+
+.tl-annee {
+	flex-shrink: 0;
+	min-width: 7.5rem;
+	font-family: "Baloo 2", sans-serif;
+	font-weight: 700;
+	color: var(--ocre);
+}
+
+.tl-btn.ouvert .tl-annee {
+	color: var(--brun);
+}
+
+.tl-titre {
+	font-weight: 600;
+}
+
+.tl-detail {
+	padding: 0.9rem 1rem 0.9rem 2.9rem;
+	border-left: 3px solid var(--ocre);
+	margin: 0.25rem 0 0.5rem 1.4rem;
+	animation: tl-apparition 0.25s ease;
+}
+
+@keyframes tl-apparition {
+	from {
+		opacity: 0;
+		transform: translateY(-4px);
+	}
+	to {
+		opacity: 1;
+		transform: translateY(0);
+	}
+}
+
+@media (max-width: 720px) {
+	.blason {
+		grid-template-columns: 1fr;
+	}
+
+	.bandeau {
+		flex-direction: column;
+		gap: 1rem;
+		min-height: 55vh;
+	}
+
+	.nav {
+		gap: 1rem;
+		font-size: 0.85rem;
+	}
+
+	body {
+		font-size: 1.1rem;
+	}
+
+	.blason p,
+	.presentation p,
+	.etape p {
+		font-size: 1.15rem;
+	}
+
+	.box-3d-legende,
+	.box-3d-echec {
+		font-size: 1rem;
+	}
+
+	.note {
+		font-size: 0.95rem;
+	}
+
+	.fiche, .etape {
+		padding: 1.5rem 1.25rem;
+	}
+
+	.fiche-liste div {
+		grid-template-columns: 1fr;
+		gap: 0.25rem;
+	}
+
+	.box-3d model-viewer {
+		height: 300px;
+	}
+
+	.timeline-annee {
+		min-width: 5.5rem;
+	}
+
+	.tl-annee {
+		min-width: 5.5rem;
+	}
+
+	.tl-btn {
+		flex-wrap: wrap;
+	}
+
+	.tl-detail {
+		padding-left: 1rem;
+		margin-left: 0.5rem;
+	}
+}
+
+html {
+	scroll-behavior: smooth;
+}
+
+.page-hero-camps {
+	background-image: linear-gradient(160deg, rgba(92, 58, 1, 0.92) 0%, rgba(161, 100, 2, 0.85) 100%), url("../assets/france-camps-flou.jpg");
+}
+
+.camps {
+	max-width: 48rem;
+	margin: 0 auto;
+	padding: 2rem 1.5rem 3rem;
+	display: flex;
+	flex-direction: column;
+	gap: 2.5rem;
+}
+
+.carte-aide {
+	font-size: 0.95rem;
+	font-style: italic;
+	color: rgba(31, 41, 51, 0.7);
+	margin-bottom: 1.25rem;
+}
+
+.carte-france {
+	position: relative;
+	border-radius: 10px;
+	overflow: hidden;
+}
+
+.carte-france img {
+	display: block;
+	width: 100%;
+	height: auto;
+}
+
+.pin {
+	position: absolute;
+	width: 2.2rem;
+	height: 2.2rem;
+	transform: translate(-50%, -100%);
+	transition: transform 0.2s ease;
+}
+
+.pin svg {
+	width: 100%;
+	height: 100%;
+	filter: drop-shadow(0 3px 5px rgba(92, 58, 1, 0.45));
+}
+
+.pin path {
+	fill: var(--jaune);
+	stroke: #ffffff;
+	stroke-width: 1.2;
+}
+
+.pin circle {
+	fill: #ffffff;
+}
+
+.pin:hover, .pin:focus-visible {
+	transform: translate(-50%, -100%) scale(1.25);
+	z-index: 3;
+}
+
+.pin-apercu {
+	position: absolute;
+	bottom: calc(100% + 0.6rem);
+	left: 50%;
+	transform: translateX(-50%) translateY(0.35rem);
+	width: 11.5rem;
+	background-color: #ffffff;
+	border-radius: 10px;
+	box-shadow: 0 10px 26px rgba(92, 58, 1, 0.35);
+	padding: 0.5rem;
+	display: flex;
+	flex-direction: column;
+	gap: 0.15rem;
+	text-align: center;
+	opacity: 0;
+	visibility: hidden;
+	pointer-events: none;
+	transition: opacity 0.2s ease, transform 0.2s ease, visibility 0.2s;
+	z-index: 4;
+}
+
+.pin-apercu::after {
+	content: "";
+	position: absolute;
+	top: 100%;
+	left: 50%;
+	transform: translateX(-50%);
+	border: 0.5rem solid transparent;
+	border-top-color: #ffffff;
+}
+
+.pin:hover .pin-apercu, .pin:focus-visible .pin-apercu {
+	opacity: 1;
+	visibility: visible;
+	transform: translateX(-50%) translateY(0);
+}
+
+.apercu-photo {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: center;
+	gap: 0.25rem;
+	height: 4.5rem;
+	border-radius: 7px;
+	background-image: linear-gradient(160deg, var(--brun), var(--ocre));
+	color: rgba(255, 251, 235, 0.85);
+	font-size: 0.7rem;
+	font-weight: 700;
+	margin-bottom: 0.3rem;
+}
+
+.apercu-photo svg {
+	width: 1.5rem;
+	height: 1.5rem;
+}
+
+.apercu-lieu {
+	font-weight: 700;
+	color: var(--brun);
+	font-size: 0.85rem;
+}
+
+.apercu-date {
+	font-size: 0.75rem;
+	color: var(--ocre);
+	font-family: "Baloo 2", sans-serif;
+	font-weight: 700;
+}
+
+.camp {
+	scroll-margin-top: 6rem;
+}
+
+.camp-photo {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: center;
+	gap: 0.5rem;
+	aspect-ratio: 16 / 9;
+	border-radius: 10px;
+	background-image: linear-gradient(160deg, var(--brun), var(--ocre));
+	color: rgba(255, 251, 235, 0.85);
+	font-weight: 700;
+	margin-bottom: 1.25rem;
+}
+
+.camp-photo svg {
+	width: 2.5rem;
+	height: 2.5rem;
+}
+
+.camp-infos {
+	font-weight: 700;
+	color: var(--ocre);
+	margin-bottom: 0.75rem;
+}
+
+@media (max-width: 640px) {
+	.pin {
+		width: 1.8rem;
+		height: 1.8rem;
+	}
+
+	.pin-apercu {
+		width: 9.5rem;
+	}
+
+	.apercu-photo {
+		height: 3.5rem;
+	}
+}
+
+.banniere-rotation {
+	display: none;
+}
+
+@media (max-width: 720px) and (orientation: portrait) and (pointer: coarse) {
+	html.montre-rotation .banniere-rotation {
+		position: fixed;
+		left: 1rem;
+		right: 1rem;
+		bottom: 1rem;
+		z-index: 20;
+		display: flex;
+		align-items: center;
+		gap: 0.75rem;
+		background-color: rgba(92, 58, 1, 0.95);
+		color: #ffffff;
+		border-radius: 12px;
+		box-shadow: 0 10px 26px rgba(92, 58, 1, 0.4);
+		padding: 0.8rem 1rem;
+	}
+
+	html.montre-rotation .banniere-rotation svg {
+		width: 1.6rem;
+		height: 1.6rem;
+		flex-shrink: 0;
+		color: var(--or);
+	}
+
+	html.montre-rotation .banniere-rotation p {
+		font-size: 0.85rem;
+		line-height: 1.4;
+	}
+
+	html.montre-rotation .banniere-rotation button {
+		margin-left: auto;
+		background: none;
+		border: none;
+		color: rgba(255, 255, 255, 0.7);
+		font-size: 1.4rem;
+		line-height: 1;
+		cursor: pointer;
+		padding: 0.25rem;
+	}
+}
+
+.pied {
+	text-align: center;
+	padding: 1.25rem;
+	font-size: 0.85rem;
+}
+
+.pied a {
+	color: var(--brun);
+	opacity: 0.55;
+	text-decoration: none;
+}
+
+.pied a:hover {
+	opacity: 1;
+	text-decoration: underline;
+}
+
+.contact-intro {
+	margin-bottom: 1.5rem;
+}
+
+.champ {
+	display: flex;
+	flex-direction: column;
+	gap: 0.3rem;
+	margin-bottom: 1.1rem;
+}
+
+.champ span {
+	font-weight: 700;
+	color: var(--ocre);
+	font-size: 0.95rem;
+}
+
+.champ input,
+.champ textarea {
+	font-family: inherit;
+	font-size: 1rem;
+	color: var(--texte);
+	background-color: #fdfaf1;
+	border: 1px solid rgba(92, 58, 1, 0.25);
+	border-radius: 8px;
+	padding: 0.65rem 0.8rem;
+	outline: none;
+	resize: vertical;
+}
+
+.champ input:focus,
+.champ textarea:focus {
+	border-color: var(--ocre);
+}
+
+.bouton-contact {
+	display: inline-block;
+	font-family: "Baloo 2", sans-serif;
+	font-weight: 700;
+	font-size: 1.05rem;
+	color: #ffffff;
+	background-color: var(--ocre);
+	border: none;
+	border-radius: 999px;
+	padding: 0.65rem 1.8rem;
+	cursor: pointer;
+	transition: background-color 0.2s ease;
+}
+
+.bouton-contact:hover {
+	background-color: var(--brun);
+}
+
+.bouton-contact:disabled {
+	opacity: 0.6;
+	cursor: wait;
+}
+
+.contact-retour {
+	margin-top: 1rem;
+	font-weight: 600;
+}
+
+.contact-ok {
+	color: #1c7a3a;
+}
+
+.contact-echec {
+	color: var(--or);
+}
+
+.contact-direct {
+	margin-top: 1.5rem;
+	font-size: 0.95rem;
+	color: rgba(31, 41, 51, 0.75);
+}
+
+.contact-direct a {
+	color: var(--ocre);
+}
